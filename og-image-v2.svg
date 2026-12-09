@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#1c0f06"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a1e"/>
+      <stop offset="1" stop-color="#ff4d00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="300" r="430" fill="url(#glow)"/>
+  <circle cx="1180" cy="40" r="220" fill="#ff6a00" opacity=".10"/>
+  <circle cx="80" cy="690" r="200" fill="#ff6a00" opacity=".08"/>
+  <!-- Logo mark, centred so no crop can cut it -->
+  <g transform="translate(565 64)">
+    <rect width="150" height="150" rx="34" fill="#0b0b10" stroke="#ff6a00" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M42 112V38l66 74V38" fill="none" stroke="url(#g)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="42" cy="38" r="9" fill="#ffffff"/>
+    <circle cx="108" cy="112" r="9" fill="#ffffff"/>
+  </g>
+  <text x="640" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="800" letter-spacing="-1" fill="#ffffff">Neuro<tspan fill="#ff6a00">Dyne</tspan></text>
+  <rect x="560" y="368" width="160" height="6" rx="3" fill="url(#g)"/>
+  <text x="640" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#e6e6eb">Sites, landing pages, apps</text>
+  <text x="640" y="496" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#e6e6eb">e criativos com IA</text>
+  <text x="640" y="572" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#ff8a1e">Sites que geram resultados</text>
+</svg>
