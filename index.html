@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+/* Remove parâmetros de rastreamento (Instagram/Meta) da barra de endereço,
+   mantendo qualquer outro parâmetro e a âncora. */
+(function(){try{var u=new URL(location.href),dirty=false;
+["utm_source","utm_medium","utm_campaign","utm_term","utm_content","fbclid","gclid"].forEach(function(k){
+if(u.searchParams.has(k)){u.searchParams.delete(k);dirty=true;}});
+if(dirty)history.replaceState(null,"",u.pathname+(u.searchParams.toString()?"?"+u.searchParams.toString():"")+u.hash);
+}catch(e){}})();
+</script>
 <meta name="color-scheme" content="dark">
 <meta name="description" content="NeuroDyne — sites, landing pages, apps, cardápios digitais, agendamento, painéis, áreas de membros e criativos com IA sob medida para o seu negócio.">
 <meta property="og:type" content="website">
