@@ -17,15 +17,15 @@ if(dirty)history.replaceState(null,"",u.pathname+(u.searchParams.toString()?"?"+
 <meta property="og:type" content="website">
 <meta property="og:title" content="NeuroDyne — Sites, Landing Pages, Apps e Criativos com IA">
 <meta property="og:description" content="NeuroDyne — sites, landing pages, apps, cardápios digitais, agendamento, painéis, áreas de membros e criativos com IA sob medida para o seu negócio.">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="NeuroDyne — Sites, landing pages, apps e criativos com IA">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon.svg">
 <meta property="og:url" content="https://jhon-oliveira.vercel.app/">
 <meta property="og:image" content="https://jhon-oliveira.vercel.app/og-image.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="NeuroDyne — sites, landing pages, apps e criativos com IA">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jhon-oliveira.vercel.app/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
 <title>NeuroDyne — Sites, Landing Pages, Apps e Criativos com IA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -206,17 +206,108 @@ section{padding:clamp(72px,10vw,128px) 0;position:relative}
 .site-hero .txt b{font-family:var(--serif);font-weight:500;font-size:1.65rem;display:block;line-height:1.12;margin:6px 0 12px}
 .pill-btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.8rem;border-radius:9px;padding:9px 16px;animation:pulsebtn 2.4s ease-in-out infinite}
 @keyframes pulsebtn{0%,100%{box-shadow:0 0 0 0 rgba(255,92,0,.5)}55%{box-shadow:0 0 0 10px rgba(255,92,0,0)}}
-.land{padding:24px;text-align:center;background:radial-gradient(400px 220px at 50% -10%,rgba(255,92,0,.22),transparent 65%)}
-.land small{color:var(--orange2);font-weight:800;letter-spacing:.16em;font-size:.66rem;text-transform:uppercase}
-.land b{font-family:var(--serif);font-weight:500;font-size:1.9rem;display:block;line-height:1.12;margin:10px 0}
-.land p{color:var(--muted);font-size:.9rem;margin:0 auto 18px;max-width:38ch}
-.fake-input{background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:11px;padding:13px 16px;text-align:left;color:var(--faint);font-size:.88rem;font-weight:600;margin:0 auto 10px;max-width:380px;display:flex;justify-content:space-between}
-.fake-input .caret{width:2px;height:16px;background:var(--orange2);animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.funnel{display:flex;gap:8px;justify-content:center;margin-top:20px}
-.funnel div{flex:1;max-width:110px}
-.funnel i{display:block;height:7px;border-radius:4px;background:linear-gradient(90deg,var(--orange),var(--amber));transform-origin:left;animation:funnel 2.8s ease-in-out infinite alternate}
-.funnel span{font-size:.68rem;color:var(--faint);font-weight:700}
+/* demonstração: landing page de curso fictício */
+.svc-preview:has(#panel-landing.active) .sim-cursor{display:none}
+.lp{position:relative;padding:18px 20px;overflow:hidden;text-align:left;
+  background:radial-gradient(420px 240px at 85% -10%,rgba(255,92,0,.20),transparent 65%),radial-gradient(360px 220px at 0% 110%,rgba(255,140,40,.10),transparent 60%),#14110e}
+@keyframes lpin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.lp-top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px;animation:lpin .55s both}
+.lp-logo{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:800;font-size:.98rem;letter-spacing:-.01em;white-space:nowrap}
+.lp-logo i{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,var(--orange2),#c23e00);display:grid;place-items:center;color:#fff;font-style:normal;flex:none;animation:floaty2 4s ease-in-out infinite}
+.lp-logo b{color:var(--orange2)}
+.lp-nav{margin-left:auto;display:flex;gap:16px;color:var(--muted);font-size:.78rem;font-weight:700}
+.lp-top-cta{background:rgba(255,92,0,.14);border:1px solid rgba(255,122,40,.5);color:var(--amber);font-weight:800;font-size:.78rem;border-radius:9px;padding:7px 13px;white-space:nowrap}
+.lp-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:18px;align-items:start}
+.lp-copy{animation:lpin .55s .08s both}
+.lp-side{animation:lpin .55s .16s both;min-width:0}
+.lp-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.35);color:#7ee2a8;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:5px 11px;white-space:nowrap}
+.lp-badge i{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none;animation:pulsedot 1.8s ease-in-out infinite}
+.lp-h{display:block;font-family:var(--display);font-weight:800;font-size:1.5rem;font-size:clamp(1.28rem,3.4cqw,1.55rem);line-height:1.1;letter-spacing:-.025em;margin:12px 0 10px;text-wrap:balance}
+.lp-h em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:-.01em;
+  background:linear-gradient(100deg,#ff5c00,#ffb25e,#ff5c00);background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 5s ease-in-out infinite}
+.lp-copy p{color:var(--muted);font-size:.86rem;line-height:1.55;margin:0 0 14px;text-wrap:pretty}
+.lp-benefits{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 12px}
+.lp-benefits li{display:flex;gap:7px;align-items:flex-start;font-size:.78rem;font-weight:700;color:#e8dac6;line-height:1.35;animation:lpin .55s both;animation-delay:calc(.2s + var(--d,0s))}
+.lp-benefits li::before{content:"✓";flex:none;width:17px;height:17px;border-radius:50%;background:rgba(37,211,102,.16);color:#7ee2a8;display:grid;place-items:center;font-size:.62rem;font-weight:800;margin-top:1px}
+.lp-video{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line2);aspect-ratio:16/9.6;
+  background:radial-gradient(240px 140px at 78% 0%,rgba(255,92,0,.42),transparent 65%),linear-gradient(150deg,#241a12,#120e0a)}
+.lp-video .bars{position:absolute;left:14px;right:14px;bottom:28px;height:50%;display:flex;align-items:flex-end;gap:6px;opacity:.45}
+.lp-video .bars i{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,var(--amber),var(--orange));transform-origin:bottom;animation:barcycle 3.6s ease-in-out infinite alternate}
+.lp-video .chip{position:absolute;top:10px;left:10px;background:rgba(8,6,4,.78);border:1px solid var(--line2);border-radius:99px;padding:4px 10px;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
+.lp-play{position:absolute;top:45%;left:50%;width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#ff6c14,#f04e00);display:grid;place-items:center;color:#fff;animation:lpplay 2.2s ease-in-out infinite}
+@keyframes lpplay{0%,100%{transform:translate(-50%,-50%) scale(1);box-shadow:0 0 0 0 rgba(255,92,0,.55)}55%{transform:translate(-50%,-50%) scale(1.07);box-shadow:0 0 0 13px rgba(255,92,0,0)}}
+.lp-vid-foot{position:absolute;left:12px;right:12px;bottom:9px;display:flex;align-items:center;gap:9px;font-size:.64rem;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.lp-vid-track{flex:1;height:5px;border-radius:3px;background:rgba(255,244,230,.16);overflow:hidden}
+.lp-vid-track i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--orange),var(--amber));animation:lpvid 7s linear infinite}
+@keyframes lpvid{0%{width:6%}82%,100%{width:74%}}
+.lp-price{margin-top:12px;display:flex;align-items:center;gap:12px;background:rgba(255,244,230,.03);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.lp-price small{color:var(--faint);font-weight:700;font-size:.7rem;display:block}
+.lp-price>b{font-family:var(--display);font-size:1.26rem;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.18}
+.lp-price>b span{color:var(--orange2)}
+.lp-price .vista{color:var(--muted);font-size:.72rem;font-weight:700;display:block}
+.lp-guarantee{margin-left:auto;flex:none;text-align:center;color:#7ee2a8;font-size:.62rem;font-weight:800;line-height:1.3;max-width:66px}
+.lp-guarantee i{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 4px;border-radius:50%;background:rgba(37,211,102,.13);border:1px solid rgba(37,211,102,.35);font-style:normal}
+.lp-cta{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;margin-top:16px;overflow:hidden;
+  background:linear-gradient(180deg,#ff6c14,#f04e00);color:#fff;font-weight:800;font-size:.98rem;border-radius:13px;padding:15px 20px;
+  animation:lpin .55s .24s both,lpglow 3s ease-in-out infinite}
+.lp-cta::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.38) 50%,transparent 68%);transform:translateX(-130%);animation:shine 3.4s ease-in-out infinite}
+.lp-cta .arr{display:inline-block;animation:arrmove 1.8s ease-in-out infinite}
+@keyframes lpglow{0%,100%{box-shadow:0 12px 30px -10px rgba(255,92,0,.6),0 0 0 0 rgba(255,92,0,.45)}50%{box-shadow:0 14px 36px -10px rgba(255,92,0,.8),0 0 0 9px rgba(255,92,0,0)}}
+.lp-foot{display:flex;align-items:center;gap:18px;margin-top:14px;animation:lpin .55s .32s both}
+.lp-count small{display:block;color:var(--faint);font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.lp-count b{font-family:var(--display);font-size:1.12rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:var(--amber);line-height:1.25}
+.lp-seats{flex:1;min-width:0}
+.lp-seats-top{display:flex;justify-content:space-between;gap:10px;font-size:.7rem;font-weight:800;color:var(--muted);margin-bottom:6px}
+.lp-seats-top b{color:var(--orange2)}
+.lp-seats-bar{height:8px;border-radius:5px;background:#2b251e;overflow:hidden}
+.lp-seats-bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--orange),var(--amber));box-shadow:0 0 12px rgba(255,122,40,.55);animation:lpseats 7s ease-in-out infinite}
+@keyframes lpseats{0%,8%{width:62%}68%,100%{width:83%}}
+.lp-toast{position:absolute;top:64px;right:14px;z-index:5;display:flex;align-items:center;gap:10px;opacity:0;
+  background:rgba(16,24,18,.95);border:1px solid rgba(37,211,102,.45);border-radius:13px;padding:10px 14px;
+  box-shadow:0 18px 40px -14px rgba(0,0,0,.8);animation:lptoast 7s cubic-bezier(.16,.84,.24,1) infinite}
+.lp-toast .ck{width:28px;height:28px;border-radius:50%;background:var(--green);color:#06281a;display:grid;place-items:center;font-weight:800;flex:none}
+.lp-toast b{display:block;font-size:.84rem;line-height:1.2}
+.lp-toast small{color:#9be8bb;font-size:.7rem;font-weight:700}
+@keyframes lptoast{0%,60%{opacity:0;transform:translateX(24px) scale(.96)}68%,90%{opacity:1;transform:none}97%,100%{opacity:0;transform:translateY(-8px) scale(.97)}}
+.lp-cursor{position:absolute;z-index:6;width:24px;height:24px;left:82%;top:12%;opacity:0;pointer-events:none;
+  filter:drop-shadow(0 4px 10px rgba(0,0,0,.6));animation:lpcursor 7s cubic-bezier(.45,.05,.35,1) infinite}
+.lp-cursor::after{content:"";position:absolute;left:-6px;top:-6px;width:32px;height:32px;border-radius:50%;border:2px solid rgba(255,138,61,.9);opacity:0;animation:lpring 7s ease-out infinite}
+@keyframes lpcursor{
+  0%{left:82%;top:12%;opacity:0;transform:scale(1)}
+  7%{opacity:1}
+  26%{left:74.8%;top:31.6%;transform:scale(1)}
+  31%{left:74.8%;top:31.6%;transform:scale(.78)}
+  36%{left:74.8%;top:31.6%;transform:scale(1)}
+  56%{left:54%;top:calc(100% - 96px);transform:scale(1)}
+  61%{left:54%;top:calc(100% - 96px);transform:scale(.78)}
+  66%{left:54%;top:calc(100% - 96px);transform:scale(1);opacity:1}
+  76%{left:63%;top:calc(100% - 68px);opacity:0}
+  100%{left:82%;top:12%;opacity:0;transform:scale(1)}}
+@keyframes lpring{0%,28%{opacity:0;transform:scale(.4)}33%{opacity:1}42%,58%{opacity:0;transform:scale(1.5)}63%{opacity:1;transform:scale(.4)}72%,100%{opacity:0;transform:scale(1.5)}}
+@container (max-width:560px){
+  .lp{padding:16px}
+  .lp-nav{display:none}
+  .lp-top-cta{margin-left:auto}
+  .lp-grid{grid-template-columns:1fr;gap:14px}
+  .lp-video{aspect-ratio:16/8.8}
+  .lp-toast{top:60px;right:10px;max-width:84%}
+  @keyframes lpcursor{
+    0%{left:84%;top:8%;opacity:0;transform:scale(1)}
+    7%{opacity:1}
+    26%{left:50%;top:55%;transform:scale(1)}
+    31%{left:50%;top:55%;transform:scale(.78)}
+    36%{left:50%;top:55%;transform:scale(1)}
+    56%{left:54%;top:calc(100% - 96px);transform:scale(1)}
+    61%{left:54%;top:calc(100% - 96px);transform:scale(.78)}
+    66%{left:54%;top:calc(100% - 96px);transform:scale(1);opacity:1}
+    76%{left:64%;top:calc(100% - 68px);opacity:0}
+    100%{left:84%;top:8%;opacity:0;transform:scale(1)}}
+}
+@media(prefers-reduced-motion:reduce){
+  .lp-cursor,.lp-toast{display:none}
+  .lp-cta,.lp-play,.lp-badge i,.lp-logo i{animation-duration:6s}
+}
 @keyframes funnel{from{transform:scaleX(.45)}to{transform:scaleX(1)}}
 .rows{padding:16px;display:flex;flex-direction:column;gap:9px}
 .row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:.86rem;font-weight:700;animation:rowin 4.5s ease-in-out infinite}
@@ -1067,18 +1158,52 @@ body.svc-paused .svc-tab[aria-selected="true"]::after{animation-play-state:pause
 
           <div class="svc-panel" role="tabpanel" id="panel-landing" aria-labelledby="tab-landing" data-title="Landing pages" data-desc="Páginas de alta conversão para campanhas, lançamentos e validações. Cada bloco existe por um motivo: levar o visitante até o botão." data-points="Foco total em conversão|Copy persuasiva|Carregamento rápido|Ideal para anúncios">
             <div class="mock">
-              <div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">suaoferta.com.br</span></div>
-              <div class="land">
-                <small>Oferta por tempo limitado</small>
-                <b>Seu próximo cliente<br>está a um clique.</b>
-                <p>Uma página direta, bonita e construída para transformar cliques em conversas no seu WhatsApp.</p>
-                <div class="fake-input"><span>Seu nome…</span><span class="caret"></span></div>
-                <span class="pill-btn">Quero aproveitar →</span>
-                <div class="funnel">
-                  <div><i></i><span>Visitas</span></div>
-                  <div><i style="animation-delay:-.9s"></i><span>Interesse</span></div>
-                  <div><i style="animation-delay:-1.8s"></i><span>Clientes</span></div>
+              <div class="mock-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">impulsodigital.com.br</span></div>
+              <div class="lp">
+                <div class="lp-top">
+                  <span class="lp-logo"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10"/></svg></i>Impulso<b>Digital</b></span>
+                  <span class="lp-nav" aria-hidden="true"><span>Conteúdo</span><span>Bônus</span><span>Garantia</span></span>
+                  <span class="lp-top-cta">Inscrever-se</span>
                 </div>
+                <div class="lp-grid">
+                  <div class="lp-copy">
+                    <span class="lp-badge"><i></i>Turma aberta · vagas limitadas</span>
+                    <b class="lp-h">Do zero às primeiras<br><em>vendas online.</em></b>
+                    <p>Marketing digital na prática: aulas diretas ao ponto e acompanhamento até a sua primeira campanha no ar.</p>
+                    <ul class="lp-benefits">
+                      <li style="--d:0s">42 aulas em vídeo</li>
+                      <li style="--d:.08s">Certificado incluso</li>
+                      <li style="--d:.16s">Comunidade de alunos</li>
+                      <li style="--d:.24s">Suporte ao vivo semanal</li>
+                    </ul>
+                  </div>
+                  <div class="lp-side">
+                    <div class="lp-video" aria-hidden="true">
+                      <span class="bars"><i style="height:34%"></i><i style="height:48%;animation-delay:-.7s"></i><i style="height:42%;animation-delay:-1.4s"></i><i style="height:62%;animation-delay:-2.1s"></i><i style="height:76%;animation-delay:-2.8s"></i><i style="height:94%;animation-delay:-3.5s"></i></span>
+                      <span class="chip">Aula de apresentação</span>
+                      <span class="lp-play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5-13-7.5Z"/></svg></span>
+                      <span class="lp-vid-foot"><span class="lp-vid-track"><i></i></span><span>01:24 / 02:00</span></span>
+                    </div>
+                    <div class="lp-price">
+                      <div>
+                        <small>De <s>R$ 497</s> por apenas</small>
+                        <b>12x de <span>R$ 19,90</span></b>
+                        <span class="vista">ou R$ 197 no Pix</span>
+                      </div>
+                      <span class="lp-guarantee"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4.5"/></svg></i>7 dias de garantia</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="lp-cta">Quero garantir minha vaga <span class="arr" aria-hidden="true">→</span></span>
+                <div class="lp-foot">
+                  <div class="lp-count"><small>Inscrições encerram em</small><b id="lpCount" aria-hidden="true">11:47:32</b></div>
+                  <div class="lp-seats">
+                    <div class="lp-seats-top"><span>Vagas preenchidas</span><b>83%</b></div>
+                    <div class="lp-seats-bar"><i></i></div>
+                  </div>
+                </div>
+                <div class="lp-toast" aria-hidden="true"><span class="ck">✓</span><span><b>Inscrição confirmada</b><small>Acesso enviado para o seu e-mail</small></span></div>
+                <span class="lp-cursor" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" stroke="#111" stroke-width="1.4"><path d="M5 3l14 7-6.5 1.5L9 18 5 3Z"/></svg></span>
               </div>
             </div>
           </div>
@@ -1614,6 +1739,19 @@ body.svc-paused .svc-tab[aria-selected="true"]::after{animation-play-state:pause
     pauseBtn.setAttribute("aria-pressed", svcPaused ? "true" : "false");
     pauseBtn.textContent = svcPaused ? "▶ Retomar animação" : "❚❚ Pausar animação";
   });
+
+  /* demonstração da landing page: contador regressivo (respeita a pausa) */
+  var lpCount = document.getElementById("lpCount");
+  var lpPanel = document.getElementById("panel-landing");
+  if(lpCount && lpPanel){
+    var lpTotal = 11*3600 + 47*60 + 32, lpLeft = lpTotal;
+    setInterval(function(){
+      if(document.hidden || preview.classList.contains("paused") || !lpPanel.classList.contains("active")) return;
+      lpLeft = lpLeft > 0 ? lpLeft - 1 : lpTotal;
+      var h = Math.floor(lpLeft/3600), m = Math.floor(lpLeft%3600/60), s = lpLeft%60;
+      lpCount.textContent = (h<10?"0":"")+h+":"+(m<10?"0":"")+m+":"+(s<10?"0":"")+s;
+    }, 1000);
+  }
 
   /* ---------- antes / depois ---------- */
   var baBox = document.getElementById("baBox"), baRange = document.getElementById("baRange");
